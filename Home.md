@@ -1,0 +1,1 @@
+For more information : Visit my blog post - [Accessing Session from Javascript using JQuery, AJAX in ASP.Net](https://kalpeshshirodker.wordpress.com/2010/12/25/accessing-session-from-javascript-using-jquery-ajax-in-asp-net/)
